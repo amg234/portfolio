@@ -2,7 +2,7 @@
 
 Personal portfolio of Amardeep Singh Grewal, built with [Astro](https://astro.build/) and
 [Tailwind CSS](https://tailwindcss.com/), and published with GitHub Pages at
-<h[https://amg234.github.io/portfolio/]>.
+<https://amg234.github.io/portfolio/>.
 
 ## Credits
 
